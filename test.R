@@ -12,6 +12,7 @@ library(ragg)
 
 set.seed(123)
 
+#工作目录是在Rstudio编辑器里面要写的，在我们的VS CODE中一般默认是项目位置
 #setwd("D:\\研究生任务大全\\实验数据分析任务大全\\一型糖尿病\\心脏\\SCRNA seq\\GSE213337\\read 10 × GSE213337\\GSE_Single_Cell")
 # 步骤1：
 
